@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+test-results/
+.DS_Store
+.sound/
+
+Stillwater.zip
+# Personal recordings are shared separately, only with the player's permission.
+*.webm
+*.mp4
+*.mov
+*.mkv

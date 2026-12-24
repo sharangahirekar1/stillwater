@@ -1,0 +1,28 @@
+{
+  "name": "stillwater-fishing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A breath-powered fishing game using Presage SmartSpectra",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node test/signal.test.mjs",
+    "test:browser": "node scripts/browser-test.mjs",
+    "format": "prettier --write server.mjs lib public/*.mjs public/*.css public/*.html scripts test"
+  },
+  "dependencies": {
+    "@fontsource/jersey-10": "5.3.1",
+    "@fontsource/nunito": "5.3.1",
+    "@fontsource/pixelify-sans": "5.3.1",
+    "@smartspectra/node-sdk": "3.5.0",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3"
+  }
+}
